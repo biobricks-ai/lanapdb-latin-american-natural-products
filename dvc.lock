@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 0de44939c8117520bf65ec1ed3439bad
+      size: 1086
+    outs:
+    - path: download/LaNaPDB_version_1.xlsx
+      hash: md5
+      md5: 83158b0811298c8c7b4b602a4544b6b3
+      size: 1376882
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/LaNaPDB_version_1.xlsx
+      hash: md5
+      md5: 83158b0811298c8c7b4b602a4544b6b3
+      size: 1376882
+    - path: stages/02_build.py
+      hash: md5
+      md5: 84049b6f15de233e754ce02e8ec2168c
+      size: 914
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 505855b07c0b35200efdcc28c4100f86
+      size: 737127

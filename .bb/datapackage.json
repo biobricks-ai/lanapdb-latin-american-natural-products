@@ -1,0 +1,105 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "id",
+          "titles": "ID",
+          "dc:description": "Internal identifier in LaNaPDB",
+          "datatype": "string"
+        },
+        {
+          "name": "original_database",
+          "titles": "Original Database",
+          "dc:description": "Source database from which this compound was retrieved",
+          "datatype": "string"
+        },
+        {
+          "name": "country",
+          "titles": "Country",
+          "dc:description": "Country of origin for the natural product",
+          "datatype": "string"
+        },
+        {
+          "name": "original_id",
+          "titles": "Original ID",
+          "dc:description": "Identifier in the original source database",
+          "datatype": "string"
+        },
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "Canonical SMILES representation of the chemical structure",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "pathway",
+          "titles": "Pathway",
+          "dc:description": "Biosynthetic pathway classification",
+          "datatype": "string"
+        },
+        {
+          "name": "superclass",
+          "titles": "Superclass",
+          "dc:description": "Chemical superclass",
+          "datatype": "string"
+        },
+        {
+          "name": "class",
+          "titles": "Class",
+          "dc:description": "Chemical class",
+          "datatype": "string"
+        },
+        {
+          "name": "slogp",
+          "titles": "SlogP",
+          "dc:description": "Calculated partition coefficient (logP)",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000251"
+        },
+        {
+          "name": "tpsa",
+          "titles": "TPSA",
+          "dc:description": "Topological Polar Surface Area",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000308"
+        },
+        {
+          "name": "mw",
+          "titles": "Molecular Weight",
+          "dc:description": "Molecular weight of the compound",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216",
+          "unit": "Dalton"
+        },
+        {
+          "name": "numrotatablebonds",
+          "titles": "Rotatable Bonds",
+          "dc:description": "Number of rotatable bonds",
+          "datatype": "integer",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000311"
+        },
+        {
+          "name": "numhbd",
+          "titles": "H-Bond Donors",
+          "dc:description": "Number of hydrogen bond donors",
+          "datatype": "integer",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000309"
+        },
+        {
+          "name": "numhba",
+          "titles": "H-Bond Acceptors",
+          "dc:description": "Number of hydrogen bond acceptors",
+          "datatype": "integer",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000310"
+        }
+      ],
+      "primaryKey": "id",
+      "aboutUrl": "http://example.org/compound/{id}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

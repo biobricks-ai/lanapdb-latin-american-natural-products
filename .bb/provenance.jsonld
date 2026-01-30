@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2025-02-18T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://github.com/alexgoga21/LaNaPDB",
+    "schema:name": "LaNaPDB (Latin American Natural Product Database)",
+    "dcterms:publisher": "alexgoga21 (GitHub)",
+    "dcterms:issued": "2024",
+    "dcterms:license": "Not specified",
+    "schema:citation": "LaNaPDB: A database of Latin American Natural Products (GitHub Repository)"
+  },
+  "dcterms:accessRights": "Public",
+  "prov:generatedAtTime": "2025-02-18T00:00:00Z"
+}

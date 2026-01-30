@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "lanapdb-latin-american-natural-products",
+  "schema:description": "The Latin American Natural Product Database (LANaPDB) is a comprehensive collection of natural products derived from Latin American biodiversity. It consolidates chemical structures and associated data from various sources across countries like Mexico, Brazil, Panama, Costa Rica, and others. The dataset includes SMILES representations for over 13,000 compounds, along with chemical classifications (Pathways, Superclasses), and calculated physicochemical properties (MW, SlogP, TPSA, H-bond donors/acceptors, Rotatable bonds). This resource is valuable for cheminformatics, drug discovery, and studying the chemical diversity of Latin American flora and fauna.",
+  "schema:keywords": ["natural products", "latin america", "medicinal chemistry", "cheminformatics", "SMILES", "biodiversity"],
+  "dcterms:license": "Not specified",
+  "schema:dateCreated": "2025-02-18",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}
