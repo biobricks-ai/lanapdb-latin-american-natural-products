@@ -1,0 +1,57 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/lanapdb-latin-american-natural-products",
+  "dcterms:title": "LaNaPDB - Latin American Natural Product Database (version 1)",
+  "dcterms:description": "A BioBricks brick derived from LaNaPDB, a consolidated database of natural products from Latin American biodiversity (Mexico, Brazil, Panama, Costa Rica and others). It contains SMILES structures for ~13,000 compounds with chemical classifications (pathway, superclass, class) and calculated physicochemical properties (MW, SlogP, TPSA, H-bond donors/acceptors, rotatable bonds). The data was downloaded from the GitHub repository alexgoga21/LaNaPDB (file 'LaNaPDB version 1.xlsx').",
+  "dcterms:license": {
+    "@id": "UNSTATED",
+    "dcterms:title": "No license file in the source GitHub repository; brick metadata records 'Not specified'"
+  },
+  "dcterms:creator": "alexgoga21 et al. (LaNaPDB authors)",
+  "dcterms:publisher": "GitHub (alexgoga21/LaNaPDB)",
+  "biobricks:licenseName": "Unstated (no license in source repository)",
+  "biobricks:licenseClass": "unknown",
+  "biobricks:merckCommercialUse": "unknown",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://github.com/alexgoga21/LaNaPDB/raw/main/LaNaPDB%20version%201.xlsx\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://api.github.com/repos/alexgoga21/LaNaPDB/license",
+      "quote": "None | message: Not Found",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/brick.jsonld",
+      "quote": "\"dcterms:license\": \"Not specified\"",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-provenance annotation agent (Claude, slice items[984:990]). The upstream source is the GitHub repository alexgoga21/LaNaPDB, from which stages/01_download.py pulls 'LaNaPDB version 1.xlsx'. The GitHub license API returns 'Not Found' and the repository (contents: 'Interactive TMAP_MAP4.html', 'LaNaPDB version 1.xlsx') contains no LICENSE file; the brick's own metadata records 'Not specified'. With no license granted, default copyright applies (all rights reserved), so redistribution terms are undetermined -> classed unknown, commercial use unknown (not permitted). HUMAN REVIEW: LaNaPDB has an associated peer-reviewed publication; check whether that paper or its supplementary material states a data license (e.g. CC BY) before any redistribution.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://github.com/alexgoga21/LaNaPDB",
+      "dcterms:title": "LaNaPDB (Latin American Natural Product Database)",
+      "dcterms:license": {
+        "@id": "UNSTATED",
+        "dcterms:title": "No LICENSE file in repository"
+      },
+      "dcterms:publisher": "alexgoga21 (GitHub)",
+      "dcat:downloadURL": "https://github.com/alexgoga21/LaNaPDB/raw/main/LaNaPDB%20version%201.xlsx",
+      "dcat:landingPage": "https://github.com/alexgoga21/LaNaPDB"
+    }
+  ],
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks licensing-provenance annotation agent (Claude, slice items[984:990])",
+    "prov:endedAtTime": {
+      "@type": "xsd:dateTime",
+      "@value": "2026-08-05T00:00:00Z"
+    }
+  }
+}
